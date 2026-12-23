@@ -5,6 +5,10 @@ class: text-center
 transition: slide-left
 colorSchema: dark
 mdc: true
+seoMeta:
+  ogTitle: How to do your job and stop writing code
+  ogDescription: Slides from my talk on test-driven development with AI.
+  ogImage: https://pages.bernting.se/slidev-tdd-with-ai/preview.jpg
 ---
 
 # How to do your job and stop writing code
